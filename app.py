@@ -2,6 +2,7 @@ from langchain_core.messages import AIMessage, HumanMessage , SystemMessage, tri
 from langchain_groq import ChatGroq
 from dotenv import load_dotenv
 import streamlit as st
+import os
 
 # Loading the api keys present in the .env file
 load_dotenv()
